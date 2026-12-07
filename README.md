@@ -97,6 +97,8 @@ I keep exploring frontend engineering, interface design, developer tools, and in
 
 <img src="https://streak-stats.demolab.com?user=rajtivari&hide_border=true&background=00000000&ring=6366f1&fire=6366f1&currStreakNum=e2e8f0&sideNums=e2e8f0&sideLabels=94a3b8&currStreakLabel=94a3b8&dates=64748b&stroke=334155" alt="GitHub contribution streak" />
 
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=rajtivari&theme=tokyo-night&hide_border=true&bg_color=00000000" alt="GitHub contribution graph" />
+
 </div>
 
 ## 🧭 Journey
