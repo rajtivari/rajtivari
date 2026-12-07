@@ -34,7 +34,7 @@ I build practical web apps and interactive experiences, focusing on useful devel
 
 A local-first developer knowledge workspace for notes, reusable code snippets, collections, a knowledge graph, and everyday developer utilities.
 
-[🌐 Live app](https://devvault.rajtivari.qd.je/) · [💻 Source code](https://github.com/rajtivari/DevVault)
+[🌐 Live app](https://rajtivari.github.io/DevVault/) · [💻 Source code](https://github.com/rajtivari/DevVault)
 
 **Built with:** React · TypeScript · Vite
 
@@ -95,14 +95,7 @@ I keep exploring frontend engineering, interface design, developer tools, and in
 
 <div align="center">
 
-<a href="https://github.com/rajtivari">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=rajtivari&show_icons=true&hide_border=true&title_color=111827&text_color=475569&icon_color=6366f1&bg_color=00000000" alt="Raj's GitHub stats" />
-</a>
-<a href="https://github.com/rajtivari?tab=repositories">
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rajtivari&layout=compact&hide_border=true&title_color=111827&text_color=475569&bg_color=00000000" alt="Most used languages" />
-</a>
-
-<img src="https://streak-stats.demolab.com?user=rajtivari&hide_border=true&background=00000000&ring=6366f1&fire=6366f1&currStreakLabel=475569" alt="GitHub contribution streak" />
+<img src="https://streak-stats.demolab.com?user=rajtivari&hide_border=true&background=00000000&ring=6366f1&fire=6366f1&currStreakNum=e2e8f0&sideNums=e2e8f0&sideLabels=94a3b8&currStreakLabel=94a3b8&dates=64748b&stroke=334155" alt="GitHub contribution streak" />
 
 </div>
 
