@@ -1,121 +1,146 @@
+<!--
+  RAJ TIVARI — GitHub Profile
+  Keep project links and status accurate. Last refreshed: December 2026.
+-->
+
 <div align="center">
 
-<img src="assets/profile-banner.svg" alt="Raj Tivari — Developer" width="100%" />
+<img src="assets/profile-banner.svg" alt="Raj Tivari — Software Developer" width="100%" />
 
-# 👋 Hey, I'm Raj Tivari
+<br />
 
-**💻 CSE Student &nbsp;·&nbsp; 🛠️ Software Developer &nbsp;·&nbsp; ✨ Builder**
+<a href="https://rajtivari.github.io/"><img src="https://img.shields.io/badge/PORTFOLIO-Visit%20website-111827?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+<a href="https://github.com/rajtivari"><img src="https://img.shields.io/badge/GITHUB-Follow-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://www.linkedin.com/in/rajtivari/"><img src="https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:tivariraj424@gmail.com"><img src="https://img.shields.io/badge/EMAIL-Say%20hello-7C3AED?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
-I build practical web apps and interactive experiences, focusing on useful developer tools, thoughtful interfaces, and learning by shipping real projects.
+<br /><br />
 
-<a href="https://rajtivari.github.io/"><img src="https://img.shields.io/badge/Portfolio-Visit-111827?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-<a href="https://github.com/rajtivari"><img src="https://img.shields.io/badge/GitHub-Follow-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-<a href="https://www.linkedin.com/in/rajtivari/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:tivariraj424@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-64748b?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+**SOFTWARE DEVELOPER · CSE STUDENT · CREATIVE BUILDER**
+
+*I turn ideas into useful software and thoughtful digital experiences.*
 
 </div>
 
 ---
 
-## 🧑‍💻 About me
+## `whoami`
 
-- 🎓 Computer Science Engineering student in Bengaluru, India.
-- 🧩 Interested in frontend development, developer productivity, and interactive experiences.
-- 🚀 Learning by building and improving real projects.
-- 🎯 Current focus: better UI, maintainable code, and useful tools.
+I'm Raj Tivari, a Computer Science Engineering student and developer based in Bengaluru, India.
 
-## 🚀 Featured projects
+I enjoy building practical web applications, exploring frontend engineering, connecting APIs, and creating interfaces that feel as good as they work. I learn by shipping projects, improving what I've built, and taking on problems that stretch my skills.
+
+- Building full-stack and frontend-focused web projects.
+- Interested in developer tools, document workflows, AI-assisted applications, and interactive experiences.
+- Currently sharpening my engineering fundamentals, product thinking, and implementation skills.
+- Open to learning opportunities, collaborations, internships, and interesting projects.
+
+---
+
+## Selected work
+
+A few projects that represent what I've been building. Each card links to the actual project or source.
 
 <table>
-<tr>
-<td width="50%" valign="top">
-
-### 🗂️ [DevVault](https://github.com/rajtivari/DevVault)
-
-A local-first developer knowledge workspace for notes, reusable code snippets, collections, a knowledge graph, and everyday developer utilities.
-
-[🌐 Live app](https://rajtivari.github.io/DevVault/) · [💻 Source code](https://github.com/rajtivari/DevVault)
-
-**Built with:** React · TypeScript · Vite
-
-> 🔒 Data stays in the browser. Account-based cloud sync is not currently available.
-
-</td>
-<td width="50%" valign="top">
-
-### 💎 [Crystal Portfolio](https://github.com/rajtivari/rajtivari.github.io)
-
-A personal portfolio exploring prismatic visuals, interactive 3D, motion, editorial typography, and project storytelling.
-
-[🌐 Visit portfolio](https://rajtivari.github.io/) · [💻 Source code](https://github.com/rajtivari/rajtivari.github.io)
-
-**Built with:** HTML · CSS · JavaScript · Three.js / WebGL
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🎮 [ApexNova](https://github.com/rajtivari/ApexNova)
-
-An eSports tournament operations project for Free Fire and BGMI, with role-based dashboard workflows and a planned API layer.
-
-[💻 Explore repository](https://github.com/rajtivari/ApexNova)
-
-**Status:** In development. Payment, KYC, and game-room workflows are mock-only.
-
-</td>
-<td width="50%" valign="top">
-
-### 🧪 More experiments
-
-I keep exploring frontend engineering, interface design, developer tools, and interactive experiences.
-
-[📚 Browse all repositories](https://github.com/rajtivari?tab=repositories)
-
-</td>
-</tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>01 · DocSwift</h3>
+      <p><b>PDF & document productivity toolkit</b></p>
+      <p>A browser-first document toolkit for merging, splitting, organizing, converting, compressing, and extracting content from PDFs and images. Includes OCR and document utilities.</p>
+      <p><b>Stack</b><br/>React · Vite · JavaScript · PDF.js · pdf-lib · Tesseract.js · Express</p>
+      <p><a href="https://docswift.rajtivari.qd.je/">↗ Open live app</a> · <a href="https://github.com/rajtivari/DocSwift">⌘ Source code</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>02 · DevVault</h3>
+      <p><b>Developer knowledge workspace</b></p>
+      <p>A local-first workspace for developer notes, reusable code snippets, collections, knowledge graphs, backups, and everyday developer utilities.</p>
+      <p><b>Stack</b><br/>React 19 · TypeScript · Vite · Browser Storage</p>
+      <p><a href="https://devvault.rajtivari.qd.je/">↗ Open live app</a> · <a href="https://github.com/rajtivari/DevVault">⌘ Source code</a></p>
+      <p><sub>Note: data is stored in the browser; cloud sync and account login are not currently included.</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>03 · Crystal Portfolio</h3>
+      <p><b>Interactive personal portfolio</b></p>
+      <p>A visual portfolio exploring editorial layouts, prismatic 3D elements, motion, and project storytelling.</p>
+      <p><b>Stack</b><br/>HTML · CSS · JavaScript · Three.js · WebGL</p>
+      <p><a href="https://rajtivari.github.io/">↗ Visit website</a> · <a href="https://github.com/rajtivari/rajtivari.github.io">⌘ Source code</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>04 · Mavern Studio®</h3>
+      <p><b>Independent digital studio</b></p>
+      <p>A studio website and brand experience focused on website design, development, landing pages, and custom web experiences.</p>
+      <p><b>Stack</b><br/>HTML · CSS · JavaScript · Three.js</p>
+      <p><a href="https://rajtivari.qd.je/">↗ Visit website</a> · <a href="https://github.com/rajtivari/-mavern-studio">⌘ Source code</a></p>
+    </td>
+  </tr>
 </table>
 
-## 🧰 Technology
+### Other work
 
-<p align="center">
-<a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="https://skillicons.dev/icons?i=html" height="42" alt="HTML" /></a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="https://skillicons.dev/icons?i=css" height="42" alt="CSS" /></a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://skillicons.dev/icons?i=js" height="42" alt="JavaScript" /></a>
-<a href="https://react.dev/"><img src="https://skillicons.dev/icons?i=react" height="42" alt="React" /></a>
-<a href="https://www.typescriptlang.org/"><img src="https://skillicons.dev/icons?i=ts" height="42" alt="TypeScript" /></a>
-<a href="https://vite.dev/"><img src="https://skillicons.dev/icons?i=vite" height="42" alt="Vite" /></a>
-<a href="https://threejs.org/"><img src="https://skillicons.dev/icons?i=threejs" height="42" alt="Three.js" /></a>
-<a href="https://git-scm.com/"><img src="https://skillicons.dev/icons?i=git" height="42" alt="Git" /></a>
-<a href="https://github.com/"><img src="https://skillicons.dev/icons?i=github" height="42" alt="GitHub" /></a>
-</p>
+- **CiteVerify** — Team hackathon project exploring scientific claim and citation verification. My contribution focused on frontend development and API integration. Repository/demo link isn't listed here until the correct team URL is confirmed.
 
-## 📊 GitHub activity
+---
+
+## Technology toolkit
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=rajtivari&hide_border=true&background=00000000&ring=6366f1&fire=6366f1&currStreakNum=e2e8f0&sideNums=e2e8f0&sideLabels=94a3b8&currStreakLabel=94a3b8&dates=64748b&stroke=334155" alt="GitHub contribution streak" />
+### Languages & web
+<img src="https://skillicons.dev/icons?i=html,css,js,ts" alt="HTML, CSS, JavaScript and TypeScript" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=rajtivari&theme=tokyo-night&hide_border=true&bg_color=00000000" alt="GitHub contribution graph" />
+### Frameworks & runtime
+<img src="https://skillicons.dev/icons?i=react,vite,nodejs,express" alt="React, Vite, Node.js and Express" />
+
+### Creative development & workflow
+<img src="https://skillicons.dev/icons?i=threejs,webgl,git,github" alt="Three.js, WebGL, Git and GitHub" />
 
 </div>
 
-## 🧭 Journey
+---
 
-| Focus | What I'm working toward |
-|:--|:--|
-| 🖥️ Frontend | Responsive interfaces, accessible UI, and polished interactions |
-| 🧰 Developer tools | Better ways to organize knowledge and reuse code |
-| 🧊 Creative coding | Exploring animation and interactive 3D |
-| 📈 Engineering habits | Clear documentation, testing, and maintainable projects |
+## GitHub activity
 
-## 🤝 Let's connect
+<div align="center">
 
-<p align="center">
-<a href="https://rajtivari.github.io/"><img src="https://img.shields.io/badge/Website-111827?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
+<img src="https://github-readme-stats.vercel.app/api?username=rajtivari&show_icons=true&hide_border=true&bg_color=0D1117&title_color=E6EDF3&text_color=9DA7B3&icon_color=8B5CF6&rank_icon=github" height="165" alt="Raj's GitHub statistics" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rajtivari&layout=compact&hide_border=true&bg_color=0D1117&title_color=E6EDF3&text_color=9DA7B3" height="165" alt="Most used programming languages" />
+
+<br />
+
+<img src="https://streak-stats.demolab.com?user=rajtivari&hide_border=true&background=0D1117&ring=8B5CF6&fire=F97316&currStreakLabel=E6EDF3&sideLabels=9DA7B3&dates=778899" alt="GitHub contribution streak" width="80%" />
+
+<br />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=rajtivari&bg_color=0D1117&color=9DA7B3&line=8B5CF6&point=F97316&area=true&hide_border=true" alt="Contribution activity graph" width="100%" />
+
+</div>
+
+---
+
+## Beyond the code
+
+- **Product thinking** — understanding the problem before choosing the implementation.
+- **Interface craft** — making responsive, clear, and considered user experiences.
+- **Learning in public** — documenting progress and improving through real projects.
+- **Creative technology** — experimenting with motion, visuals, and interactive web experiences.
+
+---
+
+## Let's connect
+
+<div align="center">
+
+<a href="https://rajtivari.github.io/"><img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
 <a href="https://www.linkedin.com/in/rajtivari/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:tivariraj424@gmail.com"><img src="https://img.shields.io/badge/Email-64748b?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-</p>
+<a href="https://github.com/rajtivari?tab=repositories"><img src="https://img.shields.io/badge/Repositories-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" /></a>
+<a href="mailto:tivariraj424@gmail.com"><img src="https://img.shields.io/badge/Email-7C3AED?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
-<p align="center"><sub>✨ Learning by building. Improving one project at a time.</sub></p>
+<br /><br />
+
+<img src="assets/signature.svg" alt="Built with curiosity by Raj Tivari" width="320" />
+
+<sub>Building steadily. Learning constantly. Shipping thoughtfully.</sub>
+
+</div>
