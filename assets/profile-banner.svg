@@ -1,13 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
-<title id="title">Raj Tivari — Developer</title><desc id="desc">Minimal premium banner with an ivory background, charcoal typography, and a subtle geometric blue accent.</desc>
-<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#dbeafe"/><stop offset="1" stop-color="#a5b4fc"/></linearGradient></defs>
-<rect width="1200" height="300" rx="18" fill="#f5f3ee"/>
-<circle cx="1050" cy="90" r="155" fill="url(#g)" opacity=".45"/>
-<path d="M950 0 L1200 0 L1200 300 L1090 260 Z" fill="#c7d2fe" opacity=".5"/>
-<path d="M1015 0 L1165 300 L1080 300 L930 0 Z" fill="#334155" opacity=".08"/>
-<text x="72" y="76" font-family="Arial, Helvetica, sans-serif" font-size="18" letter-spacing="5" fill="#64748b">DEVELOPER · BUILDER · STUDENT</text>
-<text x="68" y="165" font-family="Arial, Helvetica, sans-serif" font-size="64" font-weight="700" letter-spacing="-2" fill="#111827">RAJ TIVARI</text>
-<text x="72" y="210" font-family="Arial, Helvetica, sans-serif" font-size="23" fill="#475569">Building useful software with thoughtful design.</text>
-<rect x="72" y="244" width="56" height="4" rx="2" fill="#6366f1"/>
-<text x="142" y="251" font-family="Arial, Helvetica, sans-serif" font-size="15" letter-spacing="2" fill="#64748b">BENGALURU, INDIA</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+<title id="title">Raj Tivari — Software Developer</title>
+<desc id="desc">Dark, premium developer banner with a geometric crimson eclipse, subtle grid, and terminal-inspired identity.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#08090d"/><stop offset=".58" stop-color="#11141d"/><stop offset="1" stop-color="#19121a"/></linearGradient>
+  <radialGradient id="glow"><stop offset="0" stop-color="#a51f36" stop-opacity=".55"/><stop offset="1" stop-color="#a51f36" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#aab1c2" stroke-opacity=".08" stroke-width="1"/></pattern>
+  <linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#8e2036"/><stop offset="1" stop-color="#e2a1a8"/></linearGradient>
+</defs>
+<rect width="1200" height="340" rx="18" fill="url(#bg)"/>
+<rect width="1200" height="340" rx="18" fill="url(#grid)"/>
+<circle cx="1000" cy="154" r="250" fill="url(#glow)"/>
+<circle cx="1000" cy="154" r="112" fill="none" stroke="#bd334d" stroke-opacity=".45" stroke-width="1.5"/>
+<circle cx="1000" cy="154" r="84" fill="none" stroke="#e7b4bb" stroke-opacity=".2" stroke-width="1"/>
+<path d="M874 36L1086 274M1090 20L865 288" stroke="#d5d9e2" stroke-opacity=".12" stroke-width="1"/>
+<path d="M0 284H1200" stroke="#cbd5e1" stroke-opacity=".13"/>
+<rect x="68" y="54" width="8" height="8" rx="2" fill="#c43b55"/>
+<text x="92" y="63" fill="#aeb6c5" font-family="Arial,Helvetica,sans-serif" font-size="14" letter-spacing="4">DEVELOPER / BUILDER / CSE STUDENT</text>
+<text x="64" y="157" fill="#f4f1ed" font-family="Arial,Helvetica,sans-serif" font-size="68" font-weight="700" letter-spacing="-2">RAJ TIVARI</text>
+<text x="68" y="205" fill="#c1c7d2" font-family="Arial,Helvetica,sans-serif" font-size="22">Building useful software. Designing thoughtful experiences.</text>
+<path d="M68 244H180" stroke="url(#line)" stroke-width="3" stroke-linecap="round"/>
+<text x="68" y="281" fill="#858e9f" font-family="Arial,Helvetica,sans-serif" font-size="13" letter-spacing="3">BENGALURU, INDIA</text>
+<text x="1108" y="302" fill="#c43b55" font-family="monospace" font-size="13" text-anchor="end">[ SYSTEM ONLINE ]</text>
 </svg>
